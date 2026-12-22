@@ -1,0 +1,35 @@
+PASS: image distance, magnification, type and residual
+PASS: image distance, magnification, type and residual
+PASS: focal point
+PASS: image distance, magnification, type and residual
+PASS: image distance, magnification, type and residual
+PASS: image distance, magnification, type and residual
+PASS: inverse formula
+PASS: invalid target
+PASS: zero focal length
+PASS: zero object distance
+PASS: near focus: finite and not clamped
+PASS: beyond focus: finite and inverted
+PASS: two lenses: real intermediate image
+PASS: two lenses: virtual object for second lens
+PASS: two lenses: virtual intermediate
+PASS: two lenses: parallel input
+PASS: two lenses: final infinity
+PASS: two lenses: intermediate on second lens
+PASS: two lenses: negative second f
+PASS: refraction: both surfaces and focus
+PASS: Snell residual at both surfaces
+PASS: points on spherical surfaces
+PASS: symmetric rays
+PASS: axial ray
+PASS: thin and paraxial limit
+PASS: outside clear aperture
+0.05 12.9779665961 12.9779665961 2.99991246984 0.0458335714496 0.298417673411 0.447629039938
+1 12.8595313292 12.8595313292 2.96479015933 0.918583933624 5.98566321117 8.9991266512
+2 12.4903587462 12.4903587462 2.85669776246 1.84897760117 12.0782262519 18.2926373965
+3 11.8255288703 11.8255288703 2.66764856235 2.80463491841 18.3996021731 28.2593669682
+4 10.7605888185 10.7605888185 2.38146980721 3.80291270311 25.1077528189 39.530057595
+Checks 745, failures 0
+Grid: 88400, transmitted: 88093, TIR: 307, mismatches: 0
+Max absolute difference (cm): 2.98427949019e-13
+Minimum distance from critical sine: 8.32704039211e-06
