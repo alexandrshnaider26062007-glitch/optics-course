@@ -30,8 +30,13 @@ void symbol(sf::RenderTarget& t, sf::Vector2f p, int kind, float r, sf::Color c)
 }
 
 Game::Game(): scene({unsigned(SceneW),unsigned(SceneH)}),
-    details{{{{148,115},0,false},{{502,154},1,false},{{283,260},2,false},
-             {{445,340},3,false},{{112,362},4,false}}} {
+    details{{
+        {{267,312},0,sf::Color(56,72,86)},    // Observatory wall
+        {{300,208},1,sf::Color(130,152,169)}, // Telescope fitting
+        {{371,363},2,sf::Color(74,84,89)},    // Path marking
+        {{138,358},3,sf::Color(58,91,86)},    // Pine branches
+        {{530,240},4,sf::Color(54,75,95)}      // Mountainside
+    }} {
     createScene();
 }
 void Game::reset() {
@@ -106,7 +111,7 @@ void Game::createScene() {
         float x=12+float((i*113)%650),y=370+float((i*37)%77);
         line(scene,{x,y},{x+7,y-2},sf::Color(50,72,78),2);
     }
-    for(const auto& d:details) symbol(scene,d.pos,d.symbol,3.8f,sf::Color(212,208,161));
+    for(const auto& d:details) symbol(scene,d.pos,d.symbol,3.8f,d.color);
     scene.display();
 }
 
