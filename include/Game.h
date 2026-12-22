@@ -8,6 +8,7 @@ inline constexpr float SceneW=680, SceneH=454, LensRadius=83;
 struct Detail {
     sf::Vector2f pos;
     int symbol;
+    sf::Color color;
     bool found=false;
 };
 

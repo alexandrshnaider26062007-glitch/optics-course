@@ -49,7 +49,7 @@ int main(int argc, char** argv) {
     if(!loadFont(font)){std::cerr<<"Font not found. Put a TTF in assets/font.ttf.\n";return 1;}
     Game game;
     if(smoke) {
-        const sf::Vector2f positions[]={{148,115},{502,154},{283,260},{445,340},{112,362}};
+        const sf::Vector2f positions[]={{267,312},{300,208},{371,363},{138,358},{530,240}};
         game.updateLens(ScenePos+positions[0]);
         if(game.click(1.9)) return 2;
         for(auto p:positions) {
